@@ -15,6 +15,7 @@
 <link rel="preload" href="fonts/bs-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23f3d3db'/%3E%3Cpath d='M32 29C25 18 11 13 9 21s9 14 23 10Zm0 0c7-11 21-16 23-8s-9 14-23 10Z' fill='%23261b21'/%3E%3Cpath d='m30 31-7 20 6-3 3 5Zm4 0 7 20-6-3-3 5Z' fill='%23261b21'/%3E%3Ccircle cx='32' cy='30' r='4.500' fill='%23261b21'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="master.css">
 </head>
 <body>
 <div class="mock">Это макет сайта для группы «Торты Капкейки Бенто Самара». Фото, цены и отзывы взяты из группы ВКонтакте.</div>
@@ -305,6 +306,7 @@
   <div class="logo"><svg class="logo-bow"><use href="#bow"/></svg><span><b>Торты Капкейки Бенто</b><small>кондитер Татьяна, Самара</small></span></div>
   <p>Улица Стара-Загора, 116<br><a href="tel:+79279076216">8 927 907-62-16</a></p>
   <p><a href="https://vk.ru/club224890794" target="_blank" rel="noopener">Группа ВКонтакте</a><br><a href="https://wa.me/79279076216" target="_blank" rel="noopener">WhatsApp</a></p>
+<button type="button" class="master-open" id="master-open">Вход для мастера</button>
 </div></footer>
 
 <dialog class="dlg" id="dlg" aria-labelledby="dn">
@@ -323,7 +325,9 @@
   </div>
 </dialog>
 
-<script src="data.js?v=2"></script>
-<script src="app.js?v=2"></script>
+<script>document.write('<script src="data.js?v=' + Math.floor(Date.now()/60000) + '"><\/script>')</script>
+<script src="content.js"></script>
+<script src="app.js?v=3"></script>
+<script type="module" src="master.js"></script>
 </body>
 </html>
