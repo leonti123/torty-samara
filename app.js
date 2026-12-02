@@ -34,7 +34,7 @@ if (WHO.length) showGift(false); else $("#komu").hidden = true;
 
 /* ---------- каталог ---------- */
 const ITEMS = D.cat;
-const KIND = {bento: "Бенто-торт", set: "Набор с капкейками", cup: "Капкейки и трайфлы", cake: "Торты и рулеты"};
+const KIND = {bento: "Бенто-торт", set: "Набор с капкейками", cup: "Капкейки", cake: "Торты и рулеты"};
 const FILLS = ["Сникерс", "Красный бархат", "Вишня шоколад"];
 
 const priceTxt = x => x.p ? rub(x.p) : "по эскизу";
